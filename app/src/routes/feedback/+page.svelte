@@ -1,4 +1,6 @@
 <script>
+  import { trackEvent } from "$lib";
+
   // Responses go to the existing Google Form; entry.* are its field ids.
   const formUrl =
     "https://docs.google.com/forms/d/e/1FAIpQLSdb0JLuUl9L8GL1BCXmS3zh_qDx3a7Y-Q_1bxjB-_j0e6SaDg";
@@ -17,6 +19,7 @@
         body: new URLSearchParams(new FormData(event.target)),
       });
       status = "sent";
+      trackEvent("feedback_submit");
     } catch {
       status = "failed";
     }

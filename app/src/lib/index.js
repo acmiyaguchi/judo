@@ -9,4 +9,11 @@ function staticHostData(path, client = false) {
   return `${base_url}/${path}`;
 }
 
-export { staticHostData };
+// send a custom event to google analytics; page views are tracked automatically
+function trackEvent(name, params = {}) {
+  if (browser) {
+    window.gtag?.("event", name, params);
+  }
+}
+
+export { staticHostData, trackEvent };

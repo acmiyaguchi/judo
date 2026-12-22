@@ -1,20 +1,11 @@
 <script>
   import { page } from "$app/stores";
-  import { browser } from "$app/environment";
   let entries = ["home", "waza", "kata", "feedback"];
 
   $: title = $page.data.title
     ? `${$page.data.title} | Judo Notes`
     : "Judo Notes";
   $: description = $page.data.description ?? "My study notes for judo.";
-
-  // analytics event
-  $: ga_config = {
-    app_name: "judo-notes",
-    screen_name: $page.url.pathname,
-    page_title: $page.url.pathname,
-  };
-  $: browser && gtag("event", "page_view", ga_config);
 </script>
 
 <svelte:head>
