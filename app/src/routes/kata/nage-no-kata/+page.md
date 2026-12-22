@@ -1,5 +1,5 @@
 <script>
-  import ThrowSets from "./ThrowSets.svelte";
+  import TechniqueSets from "$lib/TechniqueSets.svelte";
   export let data;
 </script>
 
@@ -9,10 +9,9 @@ See the [official Kodokan textbook][textbook] for full details.
 
 ## techniques
 
-The kata has five sets of three throws.
-Select a throw to see its page.
+Kata forms differ from the standard techniques shown here.
 
-<ThrowSets sets={data.sets} />
+<TechniqueSets sets={data.sets} />
 
 ## videos
 

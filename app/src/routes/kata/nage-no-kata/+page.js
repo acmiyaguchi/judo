@@ -1,3 +1,5 @@
+import { kataSets } from "$lib";
+
 // the five sets of three throws, in the order they are performed
 const sets = [
   ["te-waza", ["uki-otoshi", "seoi-nage", "kata-guruma"]],
@@ -8,12 +10,8 @@ const sets = [
 ];
 
 export async function load({ fetch }) {
-  let waza = await (await fetch("/datasets/waza.json")).json();
   return {
-    sets: sets.map(([name, throws]) => ({
-      name,
-      waza: throws.map((t) => waza.find((w) => w.name == t)),
-    })),
+    sets: await kataSets(fetch, sets),
     title: "Nage-no-kata (Forms of Throwing)",
     description:
       "The 15 throws of nage-no-kata listed by group, with demonstration and instructional videos and the official Kodokan textbook.",

@@ -27,6 +27,7 @@ There are ${waza.length} animations covering the 100 Kodokan techniques and 10 e
 - [Waza (techniques)](${url.origin}/waza): Searchable gallery of every technique, ordered by gokyo-no-waza or Kodokan-IJF classification.
 - [Kata (forms)](${url.origin}/kata): Demonstration and instructional videos for each judo kata.
 - [Nage-no-kata](${url.origin}/kata/nage-no-kata): The 15 techniques of the forms of throwing.
+- [Katame-no-kata](${url.origin}/kata/katame-no-kata): The 15 techniques of the forms of grappling.
 
 ${sections.join("\n\n")}
 `;

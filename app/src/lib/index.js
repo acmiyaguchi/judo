@@ -31,6 +31,15 @@ function wazaGif(waza) {
   return staticHostData(`data/clips/waza-gif/${waza.filename}`, true);
 }
 
+// look up the techniques in each set of a kata, given [[set name, [names]], ...]
+async function kataSets(fetch, sets) {
+  let waza = await (await fetch("/datasets/waza.json")).json();
+  return sets.map(([name, techniques]) => ({
+    name,
+    waza: techniques.map((t) => waza.find((w) => w.name == t)),
+  }));
+}
+
 // send a custom event to google analytics; page views are tracked automatically
 function trackEvent(name, params = {}) {
   if (browser) {
@@ -38,4 +47,4 @@ function trackEvent(name, params = {}) {
   }
 }
 
-export { breadcrumbs, siteUrl, staticHostData, trackEvent, wazaGif };
+export { breadcrumbs, kataSets, siteUrl, staticHostData, trackEvent, wazaGif };
