@@ -5,7 +5,7 @@ I hope you find this information useful!
 Find the source code for this page on [Github].
 Reach me at [@acmiyaguchi](https://www.instagram.com/acmiyaguchi/) and visit [my homepage](https://acmiyaguchi.me).
 
-![tai-otoshi](tai-otoshi.gif)
+<img src="tai-otoshi.gif" alt="tai-otoshi" width="320" height="180" />
 
 [github]: https://github.com/acmiyaguchi/judo/tree/main
 [acmiyaguchi.me]: https://acmiyaguchi.me
