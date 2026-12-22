@@ -1,16 +1,10 @@
 <script>
   import { inview } from "svelte-inview";
-  import { staticHostData } from "$lib";
+  import { wazaGif } from "$lib";
 
   export let waza = {};
   let isInView;
   export let showMore = false;
-
-  function gifName(waza, masked = false) {
-    let parent = masked ? "waza-masked-gif" : "waza-gif";
-    let path = `data/clips/${parent}/${waza.filename}`;
-    return staticHostData(path, true);
-  }
 </script>
 
 <div class="grid-item">
@@ -41,7 +35,7 @@
   >
     {#if isInView}
       {@const alt = `${waza.name} - ${waza.description}`}
-      <img src={gifName(waza)} {alt} title={alt} />
+      <img src={wazaGif(waza)} {alt} title={alt} />
     {:else}
       <div class="placeholder">
         <i>loading...</i>

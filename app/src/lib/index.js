@@ -9,6 +9,10 @@ function staticHostData(path, client = false) {
   return `${base_url}/${path}`;
 }
 
+function wazaGif(waza) {
+  return staticHostData(`data/clips/waza-gif/${waza.filename}`, true);
+}
+
 // send a custom event to google analytics; page views are tracked automatically
 function trackEvent(name, params = {}) {
   if (browser) {
@@ -16,4 +20,4 @@ function trackEvent(name, params = {}) {
   }
 }
 
-export { staticHostData, trackEvent };
+export { staticHostData, trackEvent, wazaGif };

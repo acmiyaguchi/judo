@@ -6,6 +6,9 @@
     ? `${$page.data.title} | Judo Notes`
     : "Judo Notes";
   $: description = $page.data.description ?? "My study notes for judo.";
+  // link previews need an absolute url; every gif is 320x180
+  $: image = $page.data.image ?? `${$page.url.origin}/tai-otoshi.gif`;
+  $: imageAlt = $page.data.imageAlt ?? "Animation of tai-otoshi";
 </script>
 
 <svelte:head>
@@ -18,6 +21,13 @@
   <meta name="description" content={description} />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content={image} />
+  <meta property="og:image:type" content="image/gif" />
+  <meta property="og:image:width" content="320" />
+  <meta property="og:image:height" content="180" />
+  <meta property="og:image:alt" content={imageAlt} />
+  <meta name="twitter:card" content="summary_large_image" />
 </svelte:head>
 
 <main>

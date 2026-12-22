@@ -1,4 +1,5 @@
 import { error } from "@sveltejs/kit";
+import { wazaGif } from "$lib";
 
 export async function load({ params, fetch }) {
   // from the static directory
@@ -11,6 +12,8 @@ export async function load({ params, fetch }) {
   return {
     title: `${item.name} (${item.translated_name.toLowerCase()})`,
     description: item.description || `Animation of ${item.name}.`,
+    image: wazaGif(item),
+    imageAlt: `Animation of ${item.name}`,
     waza,
     name: params.name,
   };

@@ -7,6 +7,8 @@ const config = {
     adapter: adapter({
       fallback: "404.html",
     }),
+    // makes $page.url absolute links correct in the built pages
+    prerender: { origin: "https://judo.acmiyaguchi.me" },
   },
   extensions: [".svelte", ".md"],
   preprocess: mdsvex({
