@@ -1,5 +1,7 @@
 # nage-no-kata
 
+See the [official Kodokan textbook][textbook] for full details.
+
 ## techniques
 
 1. Te-waza
@@ -29,7 +31,7 @@
 
 <iframe width="640" height="360" src="https://www.youtube.com/embed/m3XzJFuWwss" title="Kodokan&#39;s Nage-no-Kata" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
-[textbook]: http://kodokanjudoinstitute.org/en/docs/Kata%20textbook%20Nage%20no%20Kata%202nd%2020150415.pdf
+[textbook]: https://www.kodokan.org/wp-content/uploads/2024/07/Kata-textbook-Nage-no-Kata-2nd-20150415.pdf
 
 <style>
     iframe {

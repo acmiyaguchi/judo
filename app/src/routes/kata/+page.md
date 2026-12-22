@@ -83,8 +83,8 @@ A series of kata for children.
 - [Kodokan Judo Institute - Kata][kodokan kata]
 - [Kodokan Judo Institute - Kata Textbooks][kata textbooks]
 
-[kodokan kata]: http://kodokanjudoinstitute.org/en/waza/forms/
-[kata textbooks]: http://kodokanjudoinstitute.org/en/waza/forms/textbook/
+[kodokan kata]: https://www.kodokan.org/en/techniques/kata/
+[kata textbooks]: https://www.kodokan.org/en/techniques/kata/textbook/
 
 <style>
     iframe {
