@@ -6,7 +6,7 @@
     "dev": "vite dev",
     "build": "vite build",
     "preview": "vite preview",
-    "postbuild": "npx svelte-sitemap --domain https://judo.acmiyaguchi.me"
+    "postbuild": "npx svelte-sitemap --domain https://judo.acmiyaguchi.me --ignore '**/404.html'"
   },
   "devDependencies": {
     "@sveltejs/adapter-auto": "^2.0.0",

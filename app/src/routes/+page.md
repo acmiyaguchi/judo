@@ -34,9 +34,9 @@ If you're into competition footage, [Judo Highlights][judo highlights] has quite
 He has a great eye with commentary that adds to the experience.
 
 [100-techniques]: https://www.youtube.com/watch?v=_GxcFx8LZRk&list=PLtz539PTepc16H2iu5F3Q3D7_He1EYlIQ
-[Kodokan Judo Institute]: http://kodokanjudoinstitute.org/en/
+[Kodokan Judo Institute]: https://www.kodokan.org/en/
 [IJF Academy]: https://academy.ijf.org/
-[kodokan techniques]: http://kodokanjudoinstitute.org/en/waza/list/
+[kodokan techniques]: https://www.kodokan.org/en/techniques/
 [judo-way gokyo]: https://www.youtube.com/watch?v=LMKgaMdm9UY
 [efficient judo]: https://www.youtube.com/playlist?list=PLwd8pJWYTk07K6hDg2_N-9xd31gUCsew7
 [shintaro higashi]: https://www.youtube.com/@Shigashi84
