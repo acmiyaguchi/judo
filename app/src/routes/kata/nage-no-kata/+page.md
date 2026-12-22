@@ -1,29 +1,18 @@
+<script>
+  import ThrowSets from "./ThrowSets.svelte";
+  export let data;
+</script>
+
 # nage-no-kata
 
 See the [official Kodokan textbook][textbook] for full details.
 
 ## techniques
 
-1. Te-waza
-   1. Uki-otoshi
-   2. Seoi-nage
-   3. Kata-guruma
-2. Koshi-waza
-   1. Uki-goshi
-   2. Harai-goshi
-   3. Tsuri-goshi
-3. Ashi-waza
-   1. Okuri-ashi-harai
-   2. Sasae-tsurikomi-ashi
-   3. Uchi-mata
-4. Ma-sutemi-waza
-   1. Tomoe-nage
-   2. Ura-nage
-   3. Sumi-gaeshi
-5. Yoko-sutemi-waza
-   1. Yoko-gake
-   2. Yoko-guruma
-   3. Uki-waza
+The kata has five sets of three throws.
+Select a throw to see its page.
+
+<ThrowSets sets={data.sets} />
 
 ## videos
 
