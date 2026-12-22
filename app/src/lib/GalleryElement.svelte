@@ -32,6 +32,7 @@
     <i>{waza.translated_name.toLowerCase()}</i>
   </div>
   <div
+    class="animation"
     use:inview={{
       rootMargin: "50px",
       unobserveOnEnter: true,
@@ -63,8 +64,14 @@
 </div>
 
 <style>
+  /* every gif is 320x180, so reserve the space before it loads */
+  .animation {
+    aspect-ratio: 16 / 9;
+  }
   img {
+    display: block;
     width: 100%;
+    height: 100%;
   }
   .grid-item {
     text-align: center;
