@@ -9,9 +9,14 @@ export async function load({ params, fetch }) {
   if (!item) {
     throw error(404, "Technique not found");
   }
+  // the escapes have names like kesa-gatame:escapes and no description
+  let name = item.name.replace(":", " ");
+  let translated = item.translated_name.toLowerCase();
   return {
-    title: `${item.name} (${item.translated_name.toLowerCase()})`,
-    description: item.description || `Animation of ${item.name}.`,
+    title: `${name} (${translated})`,
+    description:
+      item.description ||
+      `Animated GIF of ${name} (${translated}), from the Kodokan and IJF Academy judo technique videos.`,
     image: wazaGif(item),
     imageAlt: `Animation of ${item.name}`,
     waza,

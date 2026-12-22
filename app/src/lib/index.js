@@ -1,5 +1,23 @@
 import { browser, dev } from "$app/environment";
 
+const siteUrl = "https://judo.acmiyaguchi.me";
+
+// breadcrumb trail for search results, e.g. Judo Notes > Waza > Seoi-nage
+function breadcrumbs(pathname) {
+  let parts = pathname.split("/").filter(Boolean);
+  let items = parts.map((part, i) => ({
+    name: (part[0].toUpperCase() + part.slice(1)).replace(":", " "),
+    item: `${siteUrl}/${parts.slice(0, i + 1).join("/")}`,
+  }));
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [{ name: "Judo Notes", item: `${siteUrl}/` }, ...items].map(
+      (item, i) => ({ "@type": "ListItem", position: i + 1, ...item })
+    ),
+  };
+}
+
 // get the url to the static host to load images
 function staticHostData(path, client = false) {
   let base_url = import.meta.env.VITE_STATIC_HOST;
@@ -20,4 +38,4 @@ function trackEvent(name, params = {}) {
   }
 }
 
-export { staticHostData, trackEvent, wazaGif };
+export { breadcrumbs, siteUrl, staticHostData, trackEvent, wazaGif };

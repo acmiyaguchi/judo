@@ -1,13 +1,23 @@
 <script>
   import { page } from "$app/stores";
+  import { breadcrumbs, siteUrl } from "$lib";
   let entries = ["home", "waza", "kata", "feedback"];
 
   $: title = $page.data.title
     ? `${$page.data.title} | Judo Notes`
-    : "Judo Notes";
-  $: description = $page.data.description ?? "My study notes for judo.";
+    : "Judo Notes: Animated Guide to Judo Techniques";
+  $: description =
+    $page.data.description ??
+    "Animated GIFs of the 100 Kodokan judo techniques with English names and descriptions, plus kata videos and study resources.";
+  $: path = $page.url.pathname.replace(/\.html$/, "");
+  $: canonical = `${siteUrl}${path}`;
+  // escape "<" so the json can't close the script tag it sits in
+  $: breadcrumbJson = JSON.stringify(breadcrumbs(path)).replace(
+    /</g,
+    "\\u003c"
+  );
   // link previews need an absolute url; every gif is 320x180
-  $: image = $page.data.image ?? `${$page.url.origin}/tai-otoshi.gif`;
+  $: image = $page.data.image ?? `${siteUrl}/tai-otoshi.gif`;
   $: imageAlt = $page.data.imageAlt ?? "Animation of tai-otoshi";
 </script>
 
@@ -21,6 +31,8 @@
   <meta name="description" content={description} />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <meta property="og:url" content={canonical} />
   <meta property="og:type" content="website" />
   <meta property="og:image" content={image} />
   <meta property="og:image:type" content="image/gif" />
@@ -28,6 +40,9 @@
   <meta property="og:image:height" content="180" />
   <meta property="og:image:alt" content={imageAlt} />
   <meta name="twitter:card" content="summary_large_image" />
+  {#if path != "/"}
+    {@html `<script type="application/ld+json">${breadcrumbJson}</${"script"}>`}
+  {/if}
 </svelte:head>
 
 <main>
