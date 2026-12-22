@@ -15,9 +15,9 @@ Kata forms differ from the standard techniques shown here.
 
 ## videos
 
-<iframe loading="lazy" width="640" height="360" src="https://www.youtube-nocookie.com/embed/Rs34kU-ngOs?si=Rz1Cd2X_yK9zyMgw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<iframe loading="lazy" width="640" height="360" src="https://www.youtube-nocookie.com/embed/Rs34kU-ngOs?si=Rz1Cd2X_yK9zyMgw&enablejsapi=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
-<iframe loading="lazy" width="640" height="360" src="https://www.youtube.com/embed/TXmWKs4A1dk" title="Katame no kata - Kodokan instructional video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<iframe loading="lazy" width="640" height="360" src="https://www.youtube.com/embed/TXmWKs4A1dk?enablejsapi=1" title="Katame no kata - Kodokan instructional video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 [textbooks]: https://www.kodokan.org/en/techniques/kata/textbook/
 
