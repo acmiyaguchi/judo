@@ -9,7 +9,7 @@ See the [official Kodokan textbooks][textbooks] for full details.
 
 ## techniques
 
-_These animations show the standard techniques. The kata forms are different, so see the videos below._
+Kata forms differ from the standard techniques shown here.
 
 <TechniqueSets sets={data.sets} />
 
