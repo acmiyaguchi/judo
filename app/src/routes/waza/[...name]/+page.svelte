@@ -10,7 +10,7 @@
 
 <h1>{waza.name}</h1>
 
-<div class="container"><GalleryElement {waza} showMore={true} /></div>
+<div class="container"><GalleryElement {waza} showMore={true} eager={true} /></div>
 
 <h2>other techniques</h2>
 

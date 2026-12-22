@@ -5,6 +5,8 @@
   export let waza = {};
   let isInView;
   export let showMore = false;
+  // put the gif in the page html instead of waiting for it to scroll into view
+  export let eager = false;
 </script>
 
 <div class="grid-item">
@@ -33,8 +35,8 @@
     }}
     on:inview_change={({ detail }) => (isInView = detail.inView)}
   >
-    {#if isInView}
-      {@const alt = `${waza.name} - ${waza.description}`}
+    {#if eager || isInView}
+      {@const alt = [waza.name, waza.description].filter(Boolean).join(" - ")}
       <img src={wazaGif(waza)} {alt} title={alt} />
     {:else}
       <div class="placeholder">
