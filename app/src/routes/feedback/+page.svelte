@@ -42,6 +42,13 @@
   >
     <label for="name">name (optional)</label>
     <input id="name" name="entry.1759529052" autocomplete="name" />
+    <label for="email">email (optional, if you'd like a reply)</label>
+    <input
+      id="email"
+      name="entry.1423551416"
+      type="email"
+      autocomplete="email"
+    />
     <label for="feedback">feedback</label>
     <textarea id="feedback" name="entry.1649982709" rows="8" required />
     <button disabled={status == "sending"}>
