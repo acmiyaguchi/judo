@@ -15,6 +15,7 @@ Reach me at [@acmiyaguchi](https://www.instagram.com/acmiyaguchi/) and visit [my
 - [waza (techniques)](./waza) - Browse animations of techniques by category.
 - [kata (forms)](./kata) - Resources for learning about kata.
   - [nage-no-kata](./kata/nage-no-kata) - Notes on throwing forms.
+  - [katame-no-kata](./kata/katame-no-kata) - Notes on grappling forms.
 
 ## references and resources
 

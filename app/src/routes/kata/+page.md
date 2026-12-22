@@ -16,6 +16,8 @@ _Forms of Throwing - Three representative techniques are chosen from each of fiv
 
 ## katame-no-kata
 
+See [this page for more details](./kata/katame-no-kata).
+
 _Forms of Grappling - Five model techniques are chosen from each of three Katame-wazas: Osaekomi-waza, Shime-waza and Kansetsu-waza._
 
 <iframe loading="lazy" width="640" height="360" src="https://www.youtube-nocookie.com/embed/Rs34kU-ngOs?si=Rz1Cd2X_yK9zyMgw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
