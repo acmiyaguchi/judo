@@ -1,58 +1,91 @@
 <script>
-  import Fuse from "fuse.js";
-  import { onDestroy, onMount } from "svelte";
-  import { trackEvent } from "$lib";
-  export let data = [];
-  export let keys = [];
-  export let filteredData = [];
-  export let queryTerm = "";
-  let threshold = 0.4;
+  import { afterNavigate, beforeNavigate } from "$app/navigation";
+  import { page } from "$app/stores";
+  import { onDestroy } from "svelte";
+  import { query, trackEvent } from "$lib";
 
+  let value = "";
   let searchTimer;
   let lastTracked = "";
 
-  $: fuse = new Fuse(data, { keys: keys, includeScore: true });
+  $: onWaza = $page.route.id == "/waza";
 
-  function handleQueryTerm(queryTerm) {
-    if (queryTerm === "") {
-      filteredData = data;
-      return;
-    }
-    let result = fuse.search(queryTerm);
-    filteredData = result
-      .filter((item) => item.score < threshold)
-      .map((item) => item.item);
-  }
-  function handleInput(event) {
-    queryTerm = event.target.value.trim();
-    handleQueryTerm(queryTerm);
+  function handleInput() {
+    if (!onWaza) return;
+    $query = value.trim();
     // wait for a pause in typing so each search is only counted once
     clearTimeout(searchTimer);
     searchTimer = setTimeout(trackSearch, 1000);
   }
-  // also called when leaving the input, e.g. to click on a result
   function trackSearch() {
     clearTimeout(searchTimer);
-    if (queryTerm && queryTerm !== lastTracked) {
-      trackEvent("search", { search_term: queryTerm });
+    if ($query && $query !== lastTracked) {
+      trackEvent("search", { search_term: $query });
     }
-    lastTracked = queryTerm;
+    lastTracked = $query;
   }
-  onDestroy(() => clearTimeout(searchTimer));
+  // keep the search in the url, so it can be shared and survives going back.
+  // only done once typing is over, since analytics counts url changes as views
+  function saveSearch() {
+    if (!onWaza) return;
+    trackSearch();
+    let url = new URL(location.href);
+    if ($query) {
+      url.searchParams.set("q", $query);
+    } else {
+      url.searchParams.delete("q");
+    }
+    if (url.href !== location.href) {
+      history.replaceState(history.state, "", url);
+    }
+  }
+  // other pages submit the form normally, which opens /waza?q=...
+  function handleSubmit(event) {
+    if (!onWaza) return;
+    event.preventDefault();
+    saveSearch();
+    // hide the keyboard on phones
+    event.target.elements.q.blur();
+  }
 
-  // simulate trigger of input event
-  onMount(() => {
-    handleQueryTerm(queryTerm);
+  beforeNavigate(({ type }) => {
+    // the url has already changed when going back or forward
+    if (type != "popstate") saveSearch();
   });
+  afterNavigate(({ to }) => {
+    let q = to?.url.searchParams.get("q") ?? "";
+    value = to?.route.id == "/waza" ? q.trim() : "";
+    $query = value;
+    trackSearch();
+  });
+  onDestroy(() => clearTimeout(searchTimer));
 </script>
 
-search:
-<input
-  type="text"
-  on:input={handleInput}
-  on:change={trackSearch}
-  bind:value={queryTerm}
-/>
-{#if filteredData.length}
-  {filteredData.length} items
-{/if}
+<form action="/waza" role="search" on:submit={handleSubmit}>
+  <input
+    type="search"
+    name="q"
+    placeholder="search"
+    aria-label="search techniques"
+    autocomplete="off"
+    autocapitalize="none"
+    spellcheck="false"
+    bind:value
+    on:input={handleInput}
+    on:change={saveSearch}
+  />
+</form>
+
+<style>
+  form {
+    flex: 1;
+    min-width: 0;
+    max-width: 12rem;
+  }
+  input {
+    width: 100%;
+    box-sizing: border-box;
+    /* ios zooms into inputs with text smaller than 16px */
+    font-size: 16px;
+  }
+</style>

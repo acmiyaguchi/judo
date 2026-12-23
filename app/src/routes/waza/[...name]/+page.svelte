@@ -1,11 +1,12 @@
 <script>
+  import Gallery from "$lib/Gallery.svelte";
   import GalleryElement from "$lib/GalleryElement.svelte";
-  import Waza from "../Waza.svelte";
+  import { relatedWaza } from "$lib/search";
 
   export let data;
   // find the name that matches
   let waza = data.waza.find((w) => w.name == data.name);
-  let queryTerm = waza.name.split("-")[0];
+  let showMore = false;
 </script>
 
 <h1>{waza.name}</h1>
@@ -14,9 +15,12 @@
 
 <h2>other techniques</h2>
 
-<div class="search">
-  <Waza {data} bind:queryTerm disableGallery={true} headingLevel={3} />
-</div>
+<p>
+  <input type="checkbox" bind:checked={showMore} id="showMore" />
+  <label for="showMore">show descriptions by default</label>
+</p>
+
+<Gallery waza={relatedWaza(waza, data.waza)} {showMore} />
 
 <style>
   h1 {

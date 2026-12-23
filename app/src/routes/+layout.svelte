@@ -1,6 +1,7 @@
 <script>
   import { page } from "$app/stores";
   import { breadcrumbs, siteUrl } from "$lib";
+  import SearchBar from "$lib/SearchBar.svelte";
   let entries = ["home", "waza", "kata", "feedback"];
 
   $: title = $page.data.title
@@ -50,8 +51,8 @@
     <div>
       {#each entries as entry}
         <a href={entry == "home" ? "/" : `/${entry}`}>[{entry}]</a>
-        <span />
       {/each}
+      <SearchBar />
     </div>
   </nav>
   <slot />
@@ -59,13 +60,21 @@
 
 <style>
   main {
-    margin-top: 1rem;
     padding-bottom: 3rem;
     margin: 0 auto;
     max-width: 992px;
     box-sizing: border-box;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
       Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+  }
+
+  nav div {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+  }
+  nav a {
+    padding: 0.4rem 0;
   }
 
   /* keep embedded videos within the screen on phones */
@@ -77,7 +86,7 @@
 
   @media (max-width: 992px) {
     main {
-      padding: 0 0.5rem;
+      padding: 0 0.5rem 3rem;
     }
   }
 </style>
