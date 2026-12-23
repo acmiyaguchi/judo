@@ -2,32 +2,22 @@
   import Gallery from "$lib/Gallery.svelte";
   import GroupedGallery from "$lib/GroupedGallery.svelte";
   import SearchBar from "$lib/SearchBar.svelte";
+  import { searchWaza } from "$lib/search";
   export let data;
 
   export let queryTerm = "";
   // category is the kodokan-ijf ordering, group is the gokyo-no-waza ordering
   export let grouping = "group";
   export let showMore = false;
-  export let disableGallery = false;
-  export let headingLevel = 2;
 
-  let filteredData = [];
-
-  $: showGallery = queryTerm == "" && !disableGallery;
+  $: results = searchWaza(queryTerm, data.waza);
 </script>
 
 <!-- radio dial for choosing the ordering -->
 <div class="option-container">
   <div class="option">
-    <div>
-      <SearchBar
-        data={data.waza}
-        keys={["name", "translated_name"]}
-        bind:filteredData
-        bind:queryTerm
-      />
-    </div>
-    {#if showGallery}
+    <SearchBar label />
+    {#if queryTerm == ""}
       <div>
         ordering:
         <input type="radio" bind:group={grouping} value="group" id="group" />
@@ -48,11 +38,11 @@
   </div>
 </div>
 
-{#if showGallery}
-  <GroupedGallery waza={data.waza} {grouping} {showMore} {headingLevel} />
+{#if queryTerm == ""}
+  <GroupedGallery waza={data.waza} {grouping} {showMore} />
 {:else}
-  <svelte:element this={`h${headingLevel}`}>results</svelte:element>
-  <Gallery waza={filteredData} {showMore} />
+  <h2>{results.length || "no"} {results.length == 1 ? "result" : "results"}</h2>
+  <Gallery waza={results} {showMore} />
 {/if}
 
 <style>

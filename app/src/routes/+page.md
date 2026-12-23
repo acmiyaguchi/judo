@@ -13,6 +13,8 @@ Reach me at [@acmiyaguchi](https://www.instagram.com/acmiyaguchi/) and visit [my
 ## content
 
 - [waza (techniques)](./waza) - Browse animations of techniques by category.
+  - throws: [hand](/waza?q=te-waza), [hip](/waza?q=koshi-waza), [foot](/waza?q=ashi-waza), [rear sacrifice](/waza?q=ma-sutemi-waza), [side sacrifice](/waza?q=yoko-sutemi-waza)
+  - grappling: [pins](/waza?q=osaekomi-waza), [chokes](/waza?q=shime-waza), [joint locks](/waza?q=kansetsu-waza)
 - [kata (forms)](./kata) - Resources for learning about kata.
   - [nage-no-kata](./kata/nage-no-kata) - Notes on throwing forms.
   - [katame-no-kata](./kata/katame-no-kata) - Notes on grappling forms.
@@ -44,3 +46,10 @@ He has a great eye with commentary that adds to the experience.
 [tatami talk]: https://www.youtube.com/@tatamitalk
 [hal sharp]: https://www.youtube.com/@halsharp1/videos
 [judo highlights]: https://www.youtube.com/@JudoHighlights2015
+
+<style>
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+</style>

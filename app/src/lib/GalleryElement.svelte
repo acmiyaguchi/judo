@@ -14,6 +14,8 @@
     <div class="more">
       <button
         on:click={() => (showMore = !showMore)}
+        aria-label="description of {waza.name.replace(':', ' ')}"
+        aria-expanded={showMore}
         title={showMore ? "click to show less" : "click to show description"}
       >
         {showMore ? "..." : "?"}
@@ -77,6 +79,10 @@
   /* make button float at the top right */
   .more {
     float: right;
+  }
+  .more button {
+    min-width: 2rem;
+    min-height: 2rem;
   }
   /* .description {
     text-align: justify;

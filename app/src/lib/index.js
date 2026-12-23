@@ -1,6 +1,10 @@
 import { browser, dev } from "$app/environment";
+import { writable } from "svelte/store";
 
 const siteUrl = "https://judo.acmiyaguchi.me";
+
+// what the search on the waza page is showing
+const query = writable("");
 
 // breadcrumb trail for search results, e.g. Judo Notes > Waza > Seoi-nage
 function breadcrumbs(pathname) {
@@ -47,4 +51,12 @@ function trackEvent(name, params = {}) {
   }
 }
 
-export { breadcrumbs, kataSets, siteUrl, staticHostData, trackEvent, wazaGif };
+export {
+  breadcrumbs,
+  kataSets,
+  query,
+  siteUrl,
+  staticHostData,
+  trackEvent,
+  wazaGif,
+};

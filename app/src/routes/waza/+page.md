@@ -1,4 +1,5 @@
 <script>
+  import { query } from "$lib";
   import Waza from "./Waza.svelte";
   export let data;
 </script>
@@ -13,4 +14,4 @@ There are 110 animations, including the 100 techniques and 10 escapes.
 [Kodokan Judo Institute]: https://www.kodokan.org/en/
 [IJF Academy]: https://academy.ijf.org/
 
-<Waza {data} />
+<Waza {data} queryTerm={$query} />
