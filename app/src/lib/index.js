@@ -3,7 +3,7 @@ import { writable } from "svelte/store";
 
 const siteUrl = "https://judo.acmiyaguchi.me";
 
-// what the search in the nav is showing on the waza page
+// what the search on the waza page is showing
 const query = writable("");
 
 // breadcrumb trail for search results, e.g. Judo Notes > Waza > Seoi-nage

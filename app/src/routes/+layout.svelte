@@ -52,7 +52,10 @@
       {#each entries as entry}
         <a href={entry == "home" ? "/" : `/${entry}`}>[{entry}]</a>
       {/each}
-      <SearchBar />
+      <!-- the waza page has its own, next to the ordering -->
+      {#if $page.route.id != "/waza"}
+        <SearchBar />
+      {/if}
     </div>
   </nav>
   <slot />

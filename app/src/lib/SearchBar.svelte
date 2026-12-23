@@ -4,6 +4,9 @@
   import { onDestroy } from "svelte";
   import { query, trackEvent } from "$lib";
 
+  // show "search:" in front of the field instead of a placeholder inside it
+  export let label = false;
+
   let value = "";
   let searchTimer;
   let lastTracked = "";
@@ -62,11 +65,13 @@
 </script>
 
 <form action="/waza" role="search" on:submit={handleSubmit}>
+  {#if label}<label for="search">search:</label>{/if}
   <input
+    id="search"
     type="search"
     name="q"
-    placeholder="search"
-    aria-label="search techniques"
+    placeholder={label ? undefined : "search"}
+    aria-label={label ? undefined : "search techniques"}
     autocomplete="off"
     autocapitalize="none"
     spellcheck="false"
@@ -78,12 +83,16 @@
 
 <style>
   form {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
     flex: 1;
     min-width: 0;
-    max-width: 12rem;
+    max-width: 16rem;
   }
   input {
-    width: 100%;
+    flex: 1;
+    min-width: 0;
     box-sizing: border-box;
     /* ios zooms into inputs with text smaller than 16px */
     font-size: 16px;

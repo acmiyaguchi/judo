@@ -1,6 +1,7 @@
 <script>
   import Gallery from "$lib/Gallery.svelte";
   import GroupedGallery from "$lib/GroupedGallery.svelte";
+  import SearchBar from "$lib/SearchBar.svelte";
   import { searchWaza } from "$lib/search";
   export let data;
 
@@ -15,6 +16,7 @@
 <!-- radio dial for choosing the ordering -->
 <div class="option-container">
   <div class="option">
+    <SearchBar label />
     {#if queryTerm == ""}
       <div>
         ordering:
