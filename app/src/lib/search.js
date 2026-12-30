@@ -192,14 +192,6 @@ function rank(waza, scorer) {
 
 // techniques matching the query, best first
 export function searchWaza(query, waza) {
-  // japanese names are matched as written, since the rest only handles a-z
-  let japanese = query.match(/[\u3005\u3400-\u9fff]+/g);
-  if (japanese) {
-    return waza.filter((w) =>
-      japanese.every((text) => w.japanese_name?.includes(text))
-    );
-  }
-
   let words = normalize(query)
     .split(" ")
     .filter(Boolean)

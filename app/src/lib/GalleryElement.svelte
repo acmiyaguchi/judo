@@ -26,9 +26,6 @@
     <a data-sveltekit-reload href="/waza/{waza.name}"
       ><b>{waza.name.replace(":", " ")}</b></a
     >
-    {#if waza.japanese_name}
-      <span lang="ja">{waza.japanese_name}</span>
-    {/if}
     <br />
     <i>{waza.translated_name.toLowerCase()}</i>
   </div>
@@ -86,11 +83,6 @@
   .grid-item {
     text-align: center;
     border: 1px solid #ccc;
-  }
-
-  [lang="ja"] {
-    white-space: nowrap;
-    line-height: 1;
   }
 
   /* make button float at the top right */

@@ -11,7 +11,6 @@
     "filename": "judo_1-00_te-waza_seoi-nage.gif",
     "youtube_link": "https://youtu.be/zIq0xI0ogxk",
     "description": "A technique to throw the opponent over the right shoulder by breaking his balance forward and inserting the right elbow underneath his right armpit to carry him on the back.",
-    "japanese_name": "背負投",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Seoi_nage"
   },
   {
@@ -26,7 +25,6 @@
     "filename": "judo_1-01_te-waza_ippon-seoi-nage.gif",
     "youtube_link": "https://youtu.be/FQnOlCxo4oI",
     "description": "A technique to throw the opponent over the right shoulder by breaking his balance forward and holding his right arm from the inside with the right arm to carry him on the back.",
-    "japanese_name": "一本背負投",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Ippon_seoi_nage"
   },
   {
@@ -41,7 +39,6 @@
     "filename": "judo_1-02_te-waza_seoi-otoshi.gif",
     "youtube_link": "https://youtu.be/vu1TMVNnq34",
     "description": "A technique to pull down and throw the opponent by breaking his balance forward and falling on one of the knees or both while carrying him on the back.",
-    "japanese_name": "背負落",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Seoi_otoshi"
   },
   {
@@ -56,7 +53,6 @@
     "filename": "judo_1-03_te-waza_tai-otoshi.gif",
     "youtube_link": "https://youtu.be/4x6S3Q-Ktv8",
     "description": "A technique to pull down and throw the opponent by breaking his balance forward and turning the body to the left to put the right foot in front of his right foot.",
-    "japanese_name": "体落",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Tai_otoshi"
   },
   {
@@ -71,7 +67,6 @@
     "filename": "judo_1-04_te-waza_kata-guruma.gif",
     "youtube_link": "https://youtu.be/cnHRhSy8yi4",
     "description": "A technique to uplift the opponent on both shoulders across the back of the neck and throw him down by breaking his balance forward while holding his right thigh from the inside with the right arm.",
-    "japanese_name": "肩車",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Kata_guruma"
   },
   {
@@ -86,7 +81,6 @@
     "filename": "judo_1-05_te-waza_sukui-nage.gif",
     "youtube_link": "https://youtu.be/vU6aJ2kFxoI",
     "description": "A technique to uplift and throw down the opponent by breaking his balance backward while stepping behind him and holding both of his thighs from the front side with both hands or another technique to uplift the opponent’s one of thighs and throw him down by inserting the hand between his legs.",
-    "japanese_name": "掬投",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Sukui_Nage"
   },
   {
@@ -101,7 +95,6 @@
     "filename": "judo_1-06_te-waza_obi-otoshi.gif",
     "youtube_link": "https://youtu.be/ff8U2TVZIYI",
     "description": "A technique to uplift and throw down the opponent by grabbing the front side of his belt with the right hand, pulling it forward while stepping behind him and holding his hip from the front side with the left hand to break his balance backward.",
-    "japanese_name": "帯落",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Obi_otoshi"
   },
   {
@@ -116,7 +109,6 @@
     "filename": "judo_1-07_te-waza_uki-otoshi.gif",
     "youtube_link": "https://youtu.be/6H5tmncOY4Q",
     "description": "A technique to throw down the opponent by breaking his balance forward and pulling him down toward the frontal-right corner.",
-    "japanese_name": "浮落",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Uki_otoshi"
   },
   {
@@ -131,7 +123,6 @@
     "filename": "judo_1-08_te-waza_sumi-otoshi.gif",
     "youtube_link": "https://youtu.be/lLU9wv52ni0",
     "description": "A technique to push and throw down the opponent by breaking his balance toward the retral-right corner while stepping onto the outside of his right foot with the left.",
-    "japanese_name": "隅落",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Sumi_otoshi"
   },
   {
@@ -146,7 +137,6 @@
     "filename": "judo_1-09_te-waza_yama-arashi.gif",
     "youtube_link": "https://youtu.be/MGlyKmSuzdc",
     "description": "A technique to sweep up the opponent’s right leg with the right foot and throw him down by grabbing his right sleeve with the left hand and gripping his right side-collar with the right thumb inside while breaking his balance by lifting him up forward.",
-    "japanese_name": "山嵐",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Yama_arashi"
   },
   {
@@ -160,8 +150,7 @@
     "group_index": 0,
     "filename": "judo_1-10_te-waza_obi-tori-gaeshi.gif",
     "youtube_link": "https://youtu.be/bpc82SrunUU",
-    "description": "A technique to throw the opponent over the right shoulder by grabbing his belt over his shoulder with the right hand and holding his right arm or leg with the left hand while lifting him up.",
-    "japanese_name": "帯取返"
+    "description": "A technique to throw the opponent over the right shoulder by grabbing his belt over his shoulder with the right hand and holding his right arm or leg with the left hand while lifting him up."
   },
   {
     "name": "morote-gari",
@@ -175,7 +164,6 @@
     "filename": "judo_1-11_te-waza_morote-gari.gif",
     "youtube_link": "https://youtu.be/BHLQS4K85bs",
     "description": "A technique to reap and throw down the opponent by holding both of his legs from the outside in both hands.",
-    "japanese_name": "双手刈",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Morote_gari"
   },
   {
@@ -190,7 +178,6 @@
     "filename": "judo_1-12_te-waza_kuchiki-taoshi.gif",
     "youtube_link": "https://youtu.be/ZNL47q1aJNY",
     "description": "A technique to push down the opponent backward by holding one of his legs either from the inside or outside with one of the hands and pulling it up.",
-    "japanese_name": "朽木倒",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Kuchiki_taoshi"
   },
   {
@@ -205,7 +192,6 @@
     "filename": "judo_1-13_te-waza_kibisu-gaeshi.gif",
     "youtube_link": "https://youtu.be/tJylJYfBliA",
     "description": "A technique to throw the opponent by reaping his heel either from the inside or outside with one of the hands.",
-    "japanese_name": "踵返",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Kibisu_gaeshi"
   },
   {
@@ -220,7 +206,6 @@
     "filename": "judo_1-14_te-waza_uchi-mata-sukashi.gif",
     "youtube_link": "https://youtu.be/V-RS3uhtVWM",
     "description": "A technique to fend off the opponent’s Uchi-mata attempt and throw him down.",
-    "japanese_name": "内股透",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Uchi_mata_sukashi"
   },
   {
@@ -235,7 +220,6 @@
     "filename": "judo_1-15_te-waza_ko-uchi-gaeshi.gif",
     "youtube_link": "https://youtu.be/_MWAdYi_LC4",
     "description": "A technique to dodge the opponent’s Ko-uchi-gari attempt and throw him down.",
-    "japanese_name": "小内返",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Kouchi_gaeshi"
   },
   {
@@ -250,7 +234,6 @@
     "filename": "judo_2-00_koshi-waza_uki-goshi.gif",
     "youtube_link": "https://youtu.be/bPKwtB4lyOQ",
     "description": "A technique to throw down the opponent by breaking his balance forward and inserting the right arm through his left armpit while loading him slightly onto the hip and twisting the body.",
-    "japanese_name": "浮腰",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Uki_goshi"
   },
   {
@@ -265,7 +248,6 @@
     "filename": "judo_2-01_koshi-waza_o-goshi.gif",
     "youtube_link": "https://youtu.be/yhu1mfy2vJ4",
     "description": "A technique to load the opponent onto the back of the hip and throw him down by breaking his balance forward and inserting the right arm through his left armpit while holding his hip and drawing it closer.",
-    "japanese_name": "大腰",
     "wikipedia_link": "https://en.wikipedia.org/wiki/O_goshi"
   },
   {
@@ -280,7 +262,6 @@
     "filename": "judo_2-02_koshi-waza_koshi-guruma.gif",
     "youtube_link": "https://youtu.be/SU7Id6uVJ44",
     "description": "A technique to rotate the opponent on the axis of the hip and throw him down by breaking his balance forward and holding his neck in the right arm while thrusting the hip deeply.",
-    "japanese_name": "腰車",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Koshi_guruma"
   },
   {
@@ -295,7 +276,6 @@
     "filename": "judo_2-03_koshi-waza_tsurikomi-goshi.gif",
     "youtube_link": "https://youtu.be/McfzA0yRVt4",
     "description": "A technique to load the opponent onto the back of the hip and throw him down by breaking his balance forward while gripping his left front-lapel with the right hand and lifting it up.",
-    "japanese_name": "釣込腰",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Tsurikomi_goshi"
   },
   {
@@ -310,7 +290,6 @@
     "filename": "judo_2-04_koshi-waza_sode-tsurikomi-goshi.gif",
     "youtube_link": "https://youtu.be/QsmAxpmYLOI",
     "description": "A technique to load the opponent onto the back of the hip and throw him down by breaking his balance forward while gripping his left sleeve with the right hand and lifting it up.",
-    "japanese_name": "袖釣込腰",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Sode_tsurikomi_goshi"
   },
   {
@@ -325,7 +304,6 @@
     "filename": "judo_2-05_koshi-waza_harai-goshi.gif",
     "youtube_link": "https://youtu.be/qTo8HlAAkOo",
     "description": "A technique to sweep up the opponent with the right leg and throw him down by breaking his balance forward and loading him onto the back of the right hip.",
-    "japanese_name": "払腰",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Harai_goshi"
   },
   {
@@ -340,7 +318,6 @@
     "filename": "judo_2-06_koshi-waza_tsuri-goshi.gif",
     "youtube_link": "https://youtu.be/51Htlp7xEvE",
     "description": "A technique to load the opponent onto the back of the hip and throw him down by breaking his balance forward and grabbing the back of his belt to lift it up.",
-    "japanese_name": "釣腰",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Tsuri_goshi"
   },
   {
@@ -355,7 +332,6 @@
     "filename": "judo_2-07_koshi-waza_hane-goshi.gif",
     "youtube_link": "https://youtu.be/M9_7De6A1kk",
     "description": "A technique to spring up the opponent with the back of the right hip and the right leg and throw him down by breaking his balance forward.",
-    "japanese_name": "跳腰",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Hane_goshi"
   },
   {
@@ -370,7 +346,6 @@
     "filename": "judo_2-08_koshi-waza_utsuri-goshi.gif",
     "youtube_link": "https://youtu.be/4pQd_bEnlf0",
     "description": "A technique to throw down the opponent by counteracting his Nage-waza or other attack, holding and lifting his hip with the right arm and shifting him onto the back of the hip.",
-    "japanese_name": "移腰",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Utsuri_goshi"
   },
   {
@@ -385,7 +360,6 @@
     "filename": "judo_2-09_koshi-waza_ushiro-goshi.gif",
     "youtube_link": "https://youtu.be/ORIYstuxYT8",
     "description": "A technique to throw down the opponent vertically by counteracting his Nage-waza or other attack and holding and lifting his hip.",
-    "japanese_name": "後腰",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Ushiro_goshi"
   },
   {
@@ -400,7 +374,6 @@
     "filename": "judo_3-00_ashi-waza_de-ashi-harai.gif",
     "youtube_link": "https://youtu.be/4BUUvqxi_Kk",
     "description": "A technique to sweep the opponent’s right foot with the left foot and throw him down immediately when he takes a step forward and loads his weight onto it.",
-    "japanese_name": "出足払",
     "wikipedia_link": "https://en.wikipedia.org/wiki/De_ashi_barai"
   },
   {
@@ -415,7 +388,6 @@
     "filename": "judo_3-01_ashi-waza_hiza-guruma.gif",
     "youtube_link": "https://youtu.be/JPJx9-oAVns",
     "description": "A technique to throw down the opponent by breaking his balance forward and hold his right knee with the left foot to rotate him around it.",
-    "japanese_name": "膝車",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Hiza_guruma"
   },
   {
@@ -430,7 +402,6 @@
     "filename": "judo_3-02_ashi-waza_sasae-tsurikomi-ashi.gif",
     "youtube_link": "https://www.youtube.com/watch?v=699i--pvYmE",
     "description": "A technique to hold the opponent’s right ankle with the left foot and throw him down by breaking his balance while lifting him up forward.",
-    "japanese_name": "支釣込足",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Sasae_tsurikomi_ashi"
   },
   {
@@ -445,7 +416,6 @@
     "filename": "judo_3-03_ashi-waza_o-soto-gari.gif",
     "youtube_link": "https://www.youtube.com/watch?v=c-A_nP7mKAc",
     "description": "A technique to reap the opponent’s right leg from the outside with the right leg and throw him down by breaking his balance backward.",
-    "japanese_name": "大外刈",
     "wikipedia_link": "https://en.wikipedia.org/wiki/O_soto_gari"
   },
   {
@@ -460,7 +430,6 @@
     "filename": "judo_3-04_ashi-waza_o-uchi-gari.gif",
     "youtube_link": "https://youtu.be/0itJFhV9pDQ",
     "description": "A technique to reap the opponent’s left leg from the inside with the right leg and throw him down by breaking his balance backward.",
-    "japanese_name": "大内刈",
     "wikipedia_link": "https://en.wikipedia.org/wiki/O_uchi_gari"
   },
   {
@@ -475,7 +444,6 @@
     "filename": "judo_3-05_ashi-waza_ko-soto-gari.gif",
     "youtube_link": "https://youtu.be/jeQ541ScLB4",
     "description": "A technique to reap the opponent’s right foot from the outside with the left foot and throw him down by breaking his balance backward.",
-    "japanese_name": "小外刈",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Ko_soto_gari"
   },
   {
@@ -490,7 +458,6 @@
     "filename": "judo_3-06_ashi-waza_ko-uchi-gari.gif",
     "youtube_link": "https://youtu.be/3Jb3tZvr9Ng",
     "description": "A technique to reap the opponent’s right foot from the inside with the right foot and throw him down by breaking his balance backward.",
-    "japanese_name": "小内刈",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Ko_uchi_gari"
   },
   {
@@ -505,7 +472,6 @@
     "filename": "judo_3-07_ashi-waza_okuri-ashi-harai.gif",
     "youtube_link": "https://youtu.be/nw1ZdRjrdRI",
     "description": "A technique to throw down the opponent by driving him leftward and sweep his right foot with the left foot so that both of his feet are put together.",
-    "japanese_name": "送足払",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Okuri_ashi_barai"
   },
   {
@@ -520,7 +486,6 @@
     "filename": "judo_3-08_ashi-waza_uchi-mata.gif",
     "youtube_link": "https://youtu.be/iUpSu5J-bgw",
     "description": "A technique to sweep up the opponent’s left inner thigh with the back of the right thigh and throw him down by breaking his balance forward.",
-    "japanese_name": "内股",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Uchi_mata"
   },
   {
@@ -535,7 +500,6 @@
     "filename": "judo_3-09_ashi-waza_ko-soto-gake.gif",
     "youtube_link": "https://youtu.be/8b6kY4s4zH4",
     "description": "A technique to throw down the opponent by breaking his balance backward, hooking the left foot or leg from the outside on his right leg and uplifting his body.",
-    "japanese_name": "小外掛",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Kosoto_gake"
   },
   {
@@ -550,7 +514,6 @@
     "filename": "judo_3-10_ashi-waza_ashi-guruma.gif",
     "youtube_link": "https://youtu.be/ROeayhvom9U",
     "description": "A technique to throw down the opponent by breaking his balance forward, putting the right leg on his right knee and rotating him on its axis.",
-    "japanese_name": "足車",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Ashi_guruma"
   },
   {
@@ -565,7 +528,6 @@
     "filename": "judo_3-11_ashi-waza_harai-tsurikomi-ashi.gif",
     "youtube_link": "https://youtu.be/gGPXvWL8VbE",
     "description": "A technique to sweep up the opponent’s ankle with the left foot from the front and throw him down by breaking his balance while lifting him up forward.",
-    "japanese_name": "払釣込足",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Harai_tsurikomi_ashi"
   },
   {
@@ -580,7 +542,6 @@
     "filename": "judo_3-12_ashi-waza_o-guruma.gif",
     "youtube_link": "https://youtu.be/SnZciTAY9vc",
     "description": "A technique to throw down the opponent by breaking his balance forward and putting the right leg around the area from his lower abdomen to upper part of thighs to rotate him on its axis.",
-    "japanese_name": "大車",
     "wikipedia_link": "https://en.wikipedia.org/wiki/%C5%8C_guruma"
   },
   {
@@ -595,7 +556,6 @@
     "filename": "judo_3-13_ashi-waza_o-soto-guruma.gif",
     "youtube_link": "https://youtu.be/92KbCm6pQeI",
     "description": "A technique to throw down the opponent by breaking his balance backward and putting the right leg behind both of his legs to rotate him on its axis.",
-    "japanese_name": "大外車",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Osoto_guruma"
   },
   {
@@ -610,7 +570,6 @@
     "filename": "judo_3-14_ashi-waza_o-soto-otoshi.gif",
     "youtube_link": "https://youtu.be/2DsVvDw7b8g",
     "description": "A technique to throw down the opponent vertically by breaking his balance backward and sliding down the right leg on the back of his right thigh.",
-    "japanese_name": "大外落",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Osoto_otoshi"
   },
   {
@@ -625,7 +584,6 @@
     "filename": "judo_3-15_ashi-waza_tsubame-gaeshi.gif",
     "youtube_link": "https://youtu.be/GwweWqqFB5g",
     "description": "A technique to throw down the opponent by fending off his foot sweeping attempt and counter-sweeping with the same foot that was being attacked.",
-    "japanese_name": "燕返",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Tsubame_gaeshi"
   },
   {
@@ -640,7 +598,6 @@
     "filename": "judo_3-16_ashi-waza_o-soto-gaeshi.gif",
     "youtube_link": "https://youtu.be/8ZjM3X_EANo",
     "description": "A technique to throw down the opponent by counter-reaping his O-soto-gari attempt with the leg that is being attacked.",
-    "japanese_name": "大外返",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Osoto_gaeshi"
   },
   {
@@ -655,7 +612,6 @@
     "filename": "judo_3-17_ashi-waza_o-uchi-gaeshi.gif",
     "youtube_link": "https://youtu.be/dCyZTXyjIXE",
     "description": "A technique to throw down the opponent by counter-reaping his O-uchi-gari attempt with the leg that is being attacked.",
-    "japanese_name": "大内返",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Ouchi_gaeshi"
   },
   {
@@ -670,7 +626,6 @@
     "filename": "judo_3-18_ashi-waza_hane-goshi-gaeshi.gif",
     "youtube_link": "https://youtu.be/9bZAZSBtnGs",
     "description": "A technique to throw down the opponent by counteracting his Hane-goshi attempt either to reap or hook his pivot foot from the outside with the foot or leg.",
-    "japanese_name": "跳腰返",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Hane_goshi_gaeshi"
   },
   {
@@ -685,7 +640,6 @@
     "filename": "judo_3-19_ashi-waza_harai-goshi-gaeshi.gif",
     "youtube_link": "https://youtu.be/4U3It-7PPsc",
     "description": "A technique to throw down the opponent by counteracting his Harai-goshi attempt either to reap or hook his pivot foot from the outside with the foot or leg.",
-    "japanese_name": "払腰返",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Harai_goshi_gaeshi"
   },
   {
@@ -700,7 +654,6 @@
     "filename": "judo_3-20_ashi-waza_uchi-mata-gaeshi.gif",
     "youtube_link": "https://youtu.be/Sy6sLWxkWYw",
     "description": "A technique to throw down the opponent by counteracting his Uchi-mata attempt either to reap or hook his pivot foot from the outside with the foot or leg.",
-    "japanese_name": "内股返",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Uchi_mata_gaeshi"
   },
   {
@@ -715,7 +668,6 @@
     "filename": "judo_4-00_ma-sutemi-waza_tomoe-nage.gif",
     "youtube_link": "https://youtu.be/880WbHvHv6A",
     "description": "A technique to throw the opponent over the head by breaking his balance forward and putting the right sole on his lower abdomen while laying down the body onto the back.",
-    "japanese_name": "巴投",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Tomoe_nage"
   },
   {
@@ -730,7 +682,6 @@
     "filename": "judo_4-01_ma-sutemi-waza_sumi-gaeshi.gif",
     "youtube_link": "https://youtu.be/5VhduA5xkbA",
     "description": "A technique to throw the opponent over the head by breaking his balance forward, drawing his upper body closer, while grabbing his lapel or back with the right hand and laying down the body onto the back, and lifting up the inside of his left thigh with the right lower leg.",
-    "japanese_name": "隅返",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Sumi_gaeshi"
   },
   {
@@ -745,7 +696,6 @@
     "filename": "judo_4-02_ma-sutemi-waza_hikikomi-gaeshi.gif",
     "youtube_link": "https://youtu.be/92zUYWBp5N8",
     "description": "A technique to throw the opponent over the head by breaking his balance forward, drawing his upper body closer, while grabbing the back of his belt with the right hand and laying down the body onto the back, and lifting up the inside of his left thigh with the right lower leg.",
-    "japanese_name": "引込返",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Hikikomi_gaeshi"
   },
   {
@@ -760,7 +710,6 @@
     "filename": "judo_4-03_ma-sutemi-waza_tawara-gaeshi.gif",
     "youtube_link": "https://youtu.be/TmTWgrmViZc",
     "description": "A technique to throw the opponent over the shoulder by breaking his balance forward, leaning over his back, holding and lifting his upper body in both arms while laying down the body onto the back.",
-    "japanese_name": "俵返",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Tawara_gaeshi"
   },
   {
@@ -775,7 +724,6 @@
     "filename": "judo_4-04_ma-sutemi-waza_ura-nage.gif",
     "youtube_link": "https://youtu.be/Fgi9b8DJ5sQ",
     "description": "A technique to throw the opponent over the shoulder by counteracting the opponent’s Nage-waza or other attack and holding and lifting his upper body while laying down the body onto the back.",
-    "japanese_name": "裏投",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Ura_nage"
   },
   {
@@ -790,7 +738,6 @@
     "filename": "judo_5-00_yoko-sutemi-waza_yoko-otoshi.gif",
     "youtube_link": "https://youtu.be/MnNG67pF_a0",
     "description": "A technique to pull and throw down the opponent by breaking his balance rightward and laying down the body onto the left side while sliding the left leg toward the outside of his right foot .",
-    "japanese_name": "横落",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Yoko_otoshi"
   },
   {
@@ -805,7 +752,6 @@
     "filename": "judo_5-01_yoko-sutemi-waza_tani-otoshi.gif",
     "youtube_link": "https://youtu.be/3b9Me3Fohpk",
     "description": "A technique to pull and throw down the opponent by breaking his balance backward and laying down the body onto the left side while sliding the left leg behind him.",
-    "japanese_name": "谷落",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Tani_otoshi"
   },
   {
@@ -820,7 +766,6 @@
     "filename": "judo_5-02_yoko-sutemi-waza_hane-makikomi.gif",
     "youtube_link": "https://youtu.be/6CRBGLGz9j8",
     "description": "A technique to wrap the opponent round and throw down him by applying Hane-goshi and holding his right arm in the right armpit.",
-    "japanese_name": "跳巻込",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Hane_makikomi"
   },
   {
@@ -835,7 +780,6 @@
     "filename": "judo_5-03_yoko-sutemi-waza_soto-makikomi.gif",
     "youtube_link": "https://youtu.be/bWG9O1BVKtQ",
     "description": "A technique to wrap the opponent round and throw down him by breaking his balance forward, holding his right arm in the right armpit and thrusting the hip deeply.",
-    "japanese_name": "外巻込",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Soto_makikomi"
   },
   {
@@ -850,7 +794,6 @@
     "filename": "judo_5-04_yoko-sutemi-waza_uchi-makikomi.gif",
     "youtube_link": "https://youtu.be/5BowcjduxVc",
     "description": "A technique to wrap the opponent round and throw down him by breaking his balance forward, holding his right arm from the inside in the right arm and thrusting the hip deeply.",
-    "japanese_name": "内巻込",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Uchi_makikomi"
   },
   {
@@ -865,7 +808,6 @@
     "filename": "judo_5-05_yoko-sutemi-waza_uki-waza.gif",
     "youtube_link": "https://youtu.be/weVOpJ63gII",
     "description": "A technique to throw down the opponent by breaking his balance toward the frontal-right corner and stretching the left leg to put it on the outside of his right foot while laying down the body onto the left side and rotating him.",
-    "japanese_name": "浮技",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Uki_waza"
   },
   {
@@ -880,7 +822,6 @@
     "filename": "judo_5-06_yoko-sutemi-waza_yoko-wakare.gif",
     "youtube_link": "https://youtu.be/bp1tscHlePI",
     "description": "A technique to throw down the opponent by breaking his balance forward and stepping both feet onto the outside of his right foot while laying down the body onto the left side and rotating him over the body.",
-    "japanese_name": "横分",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Yoko_wakare"
   },
   {
@@ -895,7 +836,6 @@
     "filename": "judo_5-07_yoko-sutemi-waza_yoko-guruma.gif",
     "youtube_link": "https://youtu.be/MehP6I5cY2c",
     "description": "A technique to rotate and throw down the opponent by counteracting his Nage-waza or other attack, holding his hip with the left arm to break his balance forward, sliding the right leg between his legs from the front while twisting the body and laying down the body onto the left side.",
-    "japanese_name": "横車",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Yoko_guruma"
   },
   {
@@ -910,7 +850,6 @@
     "filename": "judo_5-08_yoko-sutemi-waza_yoko-gake.gif",
     "youtube_link": "https://youtu.be/tP1Sj1uDfSo",
     "description": "A technique to throw down the opponent by breaking his balance toward his right small toe and pushing and sweeping his right outer ankle with the left foot while laying down the body onto the left side.",
-    "japanese_name": "横掛",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Yoko_gake"
   },
   {
@@ -925,7 +864,6 @@
     "filename": "judo_5-09_yoko-sutemi-waza_daki-wakare.gif",
     "youtube_link": "https://youtu.be/Hr0cOMGBDYo",
     "description": "A technique to throw the opponent over the body by holding his upper body from behind when he is about to be on the mat with both hands and feet and twisting the body while laying down the body onto the left side.",
-    "japanese_name": "抱分",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Daki_wakare"
   },
   {
@@ -940,7 +878,6 @@
     "filename": "judo_5-10_yoko-sutemi-waza_o-soto-makikomi.gif",
     "youtube_link": "https://youtu.be/DGDv2oMwmas",
     "description": "A technique to wrap the opponent round and throw him down by applying O-soto-gari and holding his right arm in the right armpit.",
-    "japanese_name": "大外巻込",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Osoto_makikomi"
   },
   {
@@ -955,7 +892,6 @@
     "filename": "judo_5-11_yoko-sutemi-waza_uchi-mata-makikomi.gif",
     "youtube_link": "https://youtu.be/jZXENTLpJCI",
     "description": "A technique to wrap the opponent round and throw him down by applying Uchi-mata and holding his right arm in the right armpit.",
-    "japanese_name": "内股巻込",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Uchi_mata_makikomi"
   },
   {
@@ -970,7 +906,6 @@
     "filename": "judo_5-12_yoko-sutemi-waza_harai-makikomi.gif",
     "youtube_link": "https://youtu.be/VBaHzKaCXss",
     "description": "A technique to wrap the opponent round and throw him down by applying Harai-goshi and holding his right arm in the right armpit.",
-    "japanese_name": "払巻込",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Harai_makikomi"
   },
   {
@@ -984,8 +919,7 @@
     "group_index": 0,
     "filename": "judo_5-13_yoko-sutemi-waza_ko-uchi-makikomi.gif",
     "youtube_link": "https://youtu.be/_1eygIXLD_w",
-    "description": "A technique to wrap the opponent round and throw him down by breaking his balance backward and hooking the right leg on his right leg from the inside while laying down the body forward.",
-    "japanese_name": "小内巻込"
+    "description": "A technique to wrap the opponent round and throw him down by breaking his balance backward and hooking the right leg on his right leg from the inside while laying down the body forward."
   },
   {
     "name": "kani-basami",
@@ -998,8 +932,7 @@
     "group_index": 13,
     "filename": "judo_5-14_yoko-sutemi-waza_kani-basami.gif",
     "youtube_link": "https://youtu.be/OR-HGHnarYc",
-    "description": "A technique to throw down the opponent while holding his lower body with both legs by breaking his balance backward, turning the body toward his left side and putting the right leg on his lower abdomen and the left leg on the backside of both of his knees while laying down the body onto the left side.",
-    "japanese_name": "蟹挟"
+    "description": "A technique to throw down the opponent while holding his lower body with both legs by breaking his balance backward, turning the body toward his left side and putting the right leg on his lower abdomen and the left leg on the backside of both of his knees while laying down the body onto the left side."
   },
   {
     "name": "kawazu-gake",
@@ -1013,7 +946,6 @@
     "filename": "judo_5-15_yoko-sutemi-waza_kawazu-gake.gif",
     "youtube_link": "https://youtu.be/w6G57bWACi0",
     "description": "A technique to throw down the opponent by drawing him closer, turning the body, hooking the right leg around his left leg from the inside and raising the leg forward while laying down the body with him.",
-    "japanese_name": "河津掛",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Kawazu_gake"
   },
   {
@@ -1028,7 +960,6 @@
     "filename": "judo_6-00_osaekomi-waza_kesa-gatame.gif",
     "youtube_link": "https://youtu.be/NDaQuJOFBYk",
     "description": "A technique to hold down the opponent’s upper body under the right side of the chest region by holding his right arm in the left arm from the right side of the opponent lying on his back and gripping the back of his collar with the right hand.",
-    "japanese_name": "袈裟固",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Kesa-gatame"
   },
   {
@@ -1056,7 +987,6 @@
     "filename": "judo_6-02_osaekomi-waza_kuzure-kesa-gatame.gif",
     "youtube_link": "https://youtu.be/Q2fb9jaoUFQ",
     "description": "A technique to hold down the opponent’s upper body under the right side of the chest region by holding his right arm in the left arm from the right side of the opponent lying on his back and inserting the right arm through his left armpit.",
-    "japanese_name": "崩袈裟固",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Kuzure_kesa_gatame"
   },
   {
@@ -1084,7 +1014,6 @@
     "filename": "judo_6-04_osaekomi-waza_ushiro-kesa-gatame.gif",
     "youtube_link": "https://youtu.be/SBapox2M2dE",
     "description": "A technique to hold down the opponent’s upper body under the left side of the chest region by putting the left hip on the right side of his body from the right side of the opponent lying on his back, holding his right arm in the right arm and holding his upper body in the left arm.",
-    "japanese_name": "後袈裟固",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Ushiro-Kesa-Gatame"
   },
   {
@@ -1112,7 +1041,6 @@
     "filename": "judo_6-06_osaekomi-waza_kata-gatame.gif",
     "youtube_link": "https://youtu.be/zQR3IOXxO_Q",
     "description": "A technique to hold down the opponent by holding his right arm and neck with the right side of the neck and both arms from the right side of the opponent lying on his back.",
-    "japanese_name": "肩固",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Kata_gatame"
   },
   {
@@ -1140,7 +1068,6 @@
     "filename": "judo_6-08_osaekomi-waza_kami-shiho-gatame.gif",
     "youtube_link": "https://youtu.be/HFuMjOv0WN8",
     "description": "A technique to hold down the opponent’s upper body under the chest and abdomen region by gripping both sides of his belt with both hands from the top side of his head while he is lying on his back.",
-    "japanese_name": "上四方固",
     "wikipedia_link": "https://en.wikipedia.org/wiki/North%E2%80%93south_position"
   },
   {
@@ -1168,7 +1095,6 @@
     "filename": "judo_6-10_osaekomi-waza_kuzure-kami-shiho-gatame.gif",
     "youtube_link": "https://youtu.be/YUrogQWdwiY",
     "description": "A technique to hold down the opponent’s upper body under the chest and abdomen region by holding his right arm in the right arm from the diagonal-right side of his head and gripping the left side of his belt with the left hand while he is lying on his back.",
-    "japanese_name": "崩上四方固",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Kuzure_kami_shiho_gatame"
   },
   {
@@ -1196,7 +1122,6 @@
     "filename": "judo_6-12_osaekomi-waza_yoko-shiho-gatame.gif",
     "youtube_link": "https://youtu.be/TT7XJVSEQxA",
     "description": "A technique to hold down the opponent’s upper body under the chest and abdomen region by grabbing his belt or trousers through his legs with the right hand from the right side of the opponent lying on his back and gripping his left side-collar through the back of his neck with the left hand.",
-    "japanese_name": "横四方固",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Yoko_shiho_gatame"
   },
   {
@@ -1224,7 +1149,6 @@
     "filename": "judo_6-14_osaekomi-waza_tate-shiho-gatame.gif",
     "youtube_link": "https://youtu.be/55-rFmBx53g",
     "description": "A technique to hold down the opponent’s upper body under the chest and abdomen region by lying on the stomach over the opponent lying on his back, holding his right arm and neck with both hands and holding his lower body with both legs.",
-    "japanese_name": "縦四方固",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Tate_shiho_gatame"
   },
   {
@@ -1252,7 +1176,6 @@
     "filename": "judo_6-16_osaekomi-waza_uki-gatame.gif",
     "youtube_link": "https://youtu.be/e_lAjik1SUM",
     "description": "A technique to hold down the opponent’s upper body with the right leg by holding his right arm with one of the arms or both from the right side of the opponent lying on his back and stretching the left leg backward.",
-    "japanese_name": "浮固",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Knee-on-stomach"
   },
   {
@@ -1280,7 +1203,6 @@
     "filename": "judo_6-18_osaekomi-waza_ura-gatame.gif",
     "youtube_link": "https://youtu.be/eeAHZB0v3XY",
     "description": "A technique to hold down the opponent under the back region by holding his right arm with the right arm from the right side of the opponent lying on his back and grabbing his leg with the left hand.",
-    "japanese_name": "裏固",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Ura_gatame"
   },
   {
@@ -1308,7 +1230,6 @@
     "filename": "judo_7-00_shime-waza_nami-juji-jime.gif",
     "youtube_link": "https://youtu.be/k2cHry9HByQ",
     "description": "A technique to choke the opponent’s neck region by crossing the wrists from the front, gripping his side-collars with both thumbs inside and pushing both hands.",
-    "japanese_name": "並十字絞",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Nami_juji_jime"
   },
   {
@@ -1323,7 +1244,6 @@
     "filename": "judo_7-01_shime-waza_gyaku-juji-jime.gif",
     "youtube_link": "https://youtu.be/t3tQriIPdlI",
     "description": "A technique to choke the opponent’s neck region by crossing the wrists from the front gripping his side-collars with four fingers of both hands inside and tightening arms.",
-    "japanese_name": "逆十字絞",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Gyaku_J%C5%ABji-jime"
   },
   {
@@ -1338,7 +1258,6 @@
     "filename": "judo_7-02_shime-waza_kata-juji-jime.gif",
     "youtube_link": "https://youtu.be/3VZVUAmiMD8",
     "description": "A technique to choke the opponent’s neck region by crossing the wrists from the front gripping his left side-collar with four fingers of the left hand inside and the right side-collar with right thumb inside, pulling the left hand and pushing the right hand.",
-    "japanese_name": "片十字絞",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Kata_juji_jime"
   },
   {
@@ -1353,7 +1272,6 @@
     "filename": "judo_7-17_shime-waza_hadaka-jime.gif",
     "youtube_link": "https://youtu.be/9f0n8jez7iA",
     "description": "A technique to choke the opponent’s neck region without using judogi by putting the right forearm on the opponent’s throat from behind and joining the left arm on it.",
-    "japanese_name": "裸絞",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Rear_naked_choke"
   },
   {
@@ -1368,7 +1286,6 @@
     "filename": "judo_7-18_shime-waza_okuri-eri-jime.gif",
     "youtube_link": "https://youtu.be/EiqyoVcIAi8",
     "description": "A technique to choke the opponent’s neck region by gripping his left side-collar through his throat with the right hand and the right front-lapel through the left armpit with the left hand from behind, pulling the right hand in a right-rear direction and pulling down the left hand.",
-    "japanese_name": "送襟絞",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Okuri_eri_jime"
   },
   {
@@ -1383,7 +1300,6 @@
     "filename": "judo_7-19_shime-waza_kataha-jime.gif",
     "youtube_link": "https://youtu.be/yaTGgRjnwB8",
     "description": "A technique to choke the opponent’s neck region by gripping his left side-collar through his throat with right hand from behind, inserting the left arm through the left armpit to raise the arm upward, pulling the right hand in a right-rear direction and thrusting the left hand under the right arm.",
-    "japanese_name": "片羽絞",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Kata_ha_jime"
   },
   {
@@ -1398,7 +1314,6 @@
     "filename": "judo_7-20_shime-waza_katate-jime.gif",
     "youtube_link": "https://youtu.be/cHeIs-fSqwE",
     "description": "A technique to choke the opponent’s neck region by gripping his right side-collar with the right thumb inside from the left side of the opponent lying on his back.",
-    "japanese_name": "片手絞",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Kata_te_jime"
   },
   {
@@ -1413,7 +1328,6 @@
     "filename": "judo_7-21_shime-waza_ryote-jime.gif",
     "youtube_link": "https://youtu.be/-RHC4V7TQiY",
     "description": "A technique to choke the opponent’s neck region with fists from the front by gripping his left side-collar with right thumb inside and the right side-collar with left thumb inside.",
-    "japanese_name": "両手絞",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Ryo_te_jime"
   },
   {
@@ -1428,7 +1342,6 @@
     "filename": "judo_7-22_shime-waza_sode-guruma-jime.gif",
     "youtube_link": "https://youtu.be/E3nvQzClcAU",
     "description": "A technique to choke the opponent’s neck region from the front by putting the right forearm on his throat and the left forearm behind the neck to hold his neck between them, gripping the right cuff with left hand and thrusting the right hand into the right side of his neck.",
-    "japanese_name": "袖車絞",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Sode_guruma_jime"
   },
   {
@@ -1443,7 +1356,6 @@
     "filename": "judo_7-23_shime-waza_tsukkomi-jime.gif",
     "youtube_link": "https://youtu.be/dKKpnD3eLcY",
     "description": "A technique to choke the opponent’s neck region from the front by gripping his right front-lapel with the left hand and the left front-lapel with the right hand and thrusting the right hand toward the right side of his neck.",
-    "japanese_name": "突込絞",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Tsukkomi_jime"
   },
   {
@@ -1458,7 +1370,6 @@
     "filename": "judo_7-24_shime-waza_sankaku-jime.gif",
     "youtube_link": "https://youtu.be/lq1CUBRAm7s",
     "description": "A technique to choke the opponent’s neck region by holding his neck and right armpit between both legs and hooking the right foot on the back of the left knee while forming a triangular form.",
-    "japanese_name": "三角絞",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Triangle_choke"
   },
   {
@@ -1473,7 +1384,6 @@
     "filename": "judo_7-25_shime-waza_do-jime.gif",
     "youtube_link": "https://youtu.be/D_0fFcoIbvY",
     "description": "A technique to choke the opponent by holding his torso region between both legs.",
-    "japanese_name": "胴絞",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Do-jime"
   },
   {
@@ -1488,7 +1398,6 @@
     "filename": "judo_8-00_kansetsu-waza_ude-garami.gif",
     "youtube_link": "https://youtu.be/AIlTvZb4RlE",
     "description": "A technique to twist and lock the opponent’s elbow joint by grabbing his left wrist with the left hand from the right side of the opponent lying on his back and inserting the right hand to grip one's left wrist underneath his upper arm.",
-    "japanese_name": "腕緘",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Armlock"
   },
   {
@@ -1503,7 +1412,6 @@
     "filename": "judo_8-01_kansetsu-waza_ude-hishigi-juji-gatame.gif",
     "youtube_link": "https://youtu.be/OWgSOlCuMXw",
     "description": "A technique to stretch and lock the opponent’s elbow joint by grabbing his right wrist with both hands from the right side of the opponent lying on his back and holding his upper arm between both thighs.",
-    "japanese_name": "腕挫十字固",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Ude_hishigi_juji_gatame"
   },
   {
@@ -1518,7 +1426,6 @@
     "filename": "judo_8-02_kansetsu-waza_ude-hishigi-ude-gatame.gif",
     "youtube_link": "https://youtu.be/SBf0aTma1VI",
     "description": "A technique to stretch and lock the opponent’s elbow joint with both hands by holding his left wrist between the neck and the right shoulder from the right side of the opponent lying on his back.",
-    "japanese_name": "腕挫腕固",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Ude_hishigi_ude_gatame"
   },
   {
@@ -1533,7 +1440,6 @@
     "filename": "judo_8-03_kansetsu-waza_ude-hishigi-hiza-gatame.gif",
     "youtube_link": "https://youtu.be/H2HtAJdiJcE",
     "description": "A technique to stretch and lock the opponent’s elbow joint with the left knee by holding his right arm under the left armpit from the front.",
-    "japanese_name": "腕挫膝固",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Ude_hishigi_hiza_gatame"
   },
   {
@@ -1548,7 +1454,6 @@
     "filename": "judo_8-04_kansetsu-waza_ude-hishigi-waki-gatame.gif",
     "youtube_link": "https://youtu.be/8F5p1zuJRG0",
     "description": "A technique to stretch and lock the opponent’s elbow joint by grabbing his right wrist with both hands and holding the arm under the left armpit.",
-    "japanese_name": "腕挫腋固",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Ude_hishigi_waki_gatame"
   },
   {
@@ -1563,7 +1468,6 @@
     "filename": "judo_8-05_kansetsu-waza_ude-hishigi-hara-gatame.gif",
     "youtube_link": "https://youtu.be/ZzEycg8R_9M",
     "description": "A technique to stretch and lock the opponent’s elbow joint by grabbing his right wrist with the right hand from the right side of the opponent and pressing his arm on the abdomen.",
-    "japanese_name": "腕挫腹固",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Ude_hishigi_hara_gatame"
   },
   {
@@ -1578,7 +1482,6 @@
     "filename": "judo_8-06_kansetsu-waza_ude-hishigi-ashi-gatame.gif",
     "youtube_link": "https://youtu.be/ClY7g_pX-4s",
     "description": "A technique to stretch and lock the opponent’s elbow joint by hooking the right leg on his right arm from the right side of the opponent lying on his stomach.",
-    "japanese_name": "腕挫脚固",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Ude_hishigi_ashi_gatame"
   },
   {
@@ -1593,7 +1496,6 @@
     "filename": "judo_8-07_kansetsu-waza_ude-hishigi-te-gatame.gif",
     "youtube_link": "https://youtu.be/6DnvhY0tQVM",
     "description": "A technique to stretch and lock the opponent’s elbow joint by inserting the left arm from the right side of the opponent through his right armpit to grip his left front-lapel and grabbing his right wrist with the right hand or another technique to lock the opponent’s elbow joint by grabbing his wrist with one of the hands or both and twisting his wrist behind his back.",
-    "japanese_name": "腕挫手固",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Ude_hishigi_te_gatame"
   },
   {
@@ -1608,7 +1510,6 @@
     "filename": "judo_8-08_kansetsu-waza_ude-hishigi-sankaku-gatame.gif",
     "youtube_link": "https://youtu.be/WefAmW4azhk",
     "description": "A technique either to twist or stretch and lock the opponent’s elbow joint by holding his neck and right armpit between both legs and hooking the right foot on the back of the left knee while forming a triangular form.",
-    "japanese_name": "腕挫三角固",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Ude_hishigi_sankaku_gatame"
   },
   {
@@ -1623,7 +1524,6 @@
     "filename": "judo_8-09_kansetsu-waza_ashi-garami.gif",
     "youtube_link": "https://youtu.be/BWWb0GoAtZw",
     "description": "A technique to stretch and lock the opponent’s knee joint by inserting the left foot between the opponent’s legs from the front and wrapping the left leg around his right leg from behind to thrust it onto his lower abdomen.",
-    "japanese_name": "足緘",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Ashi_garami"
   }
 ]
