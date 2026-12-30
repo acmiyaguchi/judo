@@ -58,7 +58,7 @@
         </a>
         {#if waza.ijf_link}
           <a href={waza.ijf_link} target="_blank" rel="noopener noreferrer">
-            [ijf]
+            [ijf videos]
           </a>
         {/if}
         {#if waza.wikipedia_link}
@@ -101,7 +101,9 @@
   /* .description {
     text-align: justify;
   } */
-  .youtube-link {
-    margin-top: 0.3rem;
+  /* leave enough room to tap each link */
+  .youtube-link a {
+    display: inline-block;
+    padding: 0.4rem 0.2rem;
   }
 </style>
