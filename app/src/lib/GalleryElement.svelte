@@ -56,6 +56,15 @@
         <a href={waza.youtube_link} target="_blank" rel="noopener noreferrer">
           [kodokan video]
         </a>
+        {#if waza.wikipedia_link}
+          <a
+            href={waza.wikipedia_link}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            [wikipedia]
+          </a>
+        {/if}
       </div>
     {/if}
   {/if}
