@@ -25,7 +25,12 @@ The video animations have been derived from the [_KODOKAN JUDO: 100 Techniques_]
 I encourage watching the videos to better understand mechanics of each technique.
 The animations here are useful for quick reference and review.
 The Kodokan also has [definitions and descriptions of official techniques][kodokan techniques] on their website.
+The IJF has [pages for each technique][ijf techniques] with videos from competition.
+
 [Waza Book] is an open judo reference with written technique descriptions, grading requirements, and contest statistics.
+[Judo Canon] has flashcards and quizzes for the 100 techniques.
+[Judo Info] has been online since 1995, with a large archive of articles on techniques, training, and history.
+
 If you want alternative video sources, the _The Judo Way of Life_ channel has left and right-handed [demonstrations of gokyo-no-waza][judo-way gokyo].
 _Efficient Judo_ has demonstrations of [all 67 throwing techniques][efficient judo], among other useful material on their channel.
 
@@ -41,7 +46,10 @@ He has a great eye with commentary that adds to the experience.
 [Kodokan Judo Institute]: https://www.kodokan.org/en/
 [IJF Academy]: https://academy.ijf.org/
 [kodokan techniques]: https://www.kodokan.org/en/techniques/
+[ijf techniques]: https://judo.ijf.org/
 [Waza Book]: https://wazabook.com
+[Judo Canon]: https://0xcasuwu.github.io/judo-canon/
+[Judo Info]: https://judoinfo.com/
 [judo-way gokyo]: https://www.youtube.com/watch?v=LMKgaMdm9UY
 [efficient judo]: https://www.youtube.com/playlist?list=PLwd8pJWYTk07K6hDg2_N-9xd31gUCsew7
 [shintaro higashi]: https://www.youtube.com/@Shigashi84
